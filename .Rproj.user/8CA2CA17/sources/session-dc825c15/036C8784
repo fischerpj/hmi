@@ -1,0 +1,26 @@
+{
+    "id": "036C8784",
+    "path": "~/projects/hmi/src/jsonResponse.ts",
+    "project_path": "src/jsonResponse.ts",
+    "type": "js",
+    "hash": "0",
+    "contents": "",
+    "dirty": false,
+    "created": 1776072580317.0,
+    "source_on_save": false,
+    "relative_order": 5,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "33,34",
+        "scrollLine": "0"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1776071429,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1776071429,
+    "read_only": false,
+    "read_only_alternatives": []
+}
